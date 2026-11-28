@@ -37,7 +37,7 @@ SC = {SERIF: 'NotoSerifSC-SemiBold.otf', SERIF_B: 'NotoSerifSC-Black.otf', SERIF
 
 
 def face(lang, fname):
-    return SC[fname] if lang == 'chs' else fname
+    return SC.get(fname, fname) if lang == 'chs' else fname  # (an SC name stays itself: S_L_CHS below)
 
 # --- the layout (the code reads these) ----------------------------------------------------------------------------------
 L = dict(
@@ -172,7 +172,7 @@ STRINGS = [
     ('S_L_ES', SERIF, 10, 0, 'Español'),
     ('S_L_IT', SERIF, 10, 0, 'Italiano'),
     ('S_L_JA', SERIF, 10, 0, '日本語'),
-    ('S_L_CHS', SERIF, 10, 0, '简体中文'),
+    ('S_L_CHS', SC[SERIF], 10, 0, '简体中文'),  # (简 is not in the JP subsets: the picker's name in the SC face)
     ('S_BTN_TITLE', SERIF, 13, 3, ['BUTTONS', 'BOUTONS', 'TASTEN', 'BOTONES', 'PULSANTI', 'ボタン配置', '按键']),
     ('A_UP', SERIF_R, 11, 0, ['Forward / aim up', 'Avancer / viser en haut', 'Vorwärts / nach oben zielen',
                               'Avanzar / apuntar arriba', 'Avanti / mira in alto', '前進・上を狙う', '前进 / 向上瞄准']),
