@@ -67,7 +67,7 @@ STRINGS = [
     ('LEON', SERIF, 10, 2, ['LEON'] * 5 + ['レオン', '里昂', 'ЛЕОН']),
     ('ASHLEY', SERIF, 10, 2, ['ASHLEY'] * 5 + ['アシュリー', '阿什莉', 'ЭШЛИ']),
     ('AMMO', SERIF_R, 8, 2, ['AMMO', 'MUNITIONS', 'MUNITION', 'MUNICIÓN', 'MUNIZIONI', '弾薬', '弹药', 'ПАТРОНЫ']),
-    ('PTAS', SERIF_R, 8, 2, ['PESETAS', 'PESETAS', 'PESETEN', 'PESETAS', 'PESETAS', 'ペセタ', '比塞塔', 'ПЕСЕТЫ']),
+    ('PTAS', SERIF_R, 8, 2, ['PESETAS', 'PESETAS', 'PESETEN', 'PESETAS', 'PESETAS', 'ペセタ', 'ptas.', 'ПЕСЕТЫ']),
     ('CASE', SERIF, 13, 3, ['CASE', 'MALLETTE', 'KOFFER', 'MALETÍN', 'VALIGETTA', 'アタッシュケース', '手提箱', 'КЕЙС']),
     ('MAP', SERIF, 13, 3, ['MAP', 'CARTE', 'KARTE', 'MAPA', 'MAPPA', 'マップ', '地图', 'КАРТА']),
     ('AREA', SERIF_R, 8, 2, ['AREA', 'ZONE', 'GEBIET', 'ZONA', 'ZONA', 'エリア', '区域', 'ОБЛАСТЬ']),
@@ -75,7 +75,7 @@ STRINGS = [
     ('X2', SERIF_R, 9, 1, '×2'),
     ('X4', SERIF_R, 9, 1, '×4'),
     ('OFFMAP', SERIF_R, 10, 0, ['outside the area map', 'hors de la carte', 'außerhalb der Karte', 'fuera del mapa',
-                                'fuori dalla mappa', 'マップの範囲外', '区域地图之外', 'вне карты области']),
+                                'fuori dalla mappa', 'マップの範囲外', '区域地图外', 'вне карты области']),
     ('NOMAP', SERIF_R, 11, 1, ['no map', 'pas de carte', 'keine Karte', 'sin mapa', 'nessuna mappa', 'マップなし',
                                '无地图', 'карта недоступна']),
     ('BADGE_S', SERIF_B, 9, 0, 'S'),       # (the minimap's typewriters)
@@ -95,7 +95,7 @@ STRINGS = [
     ('S_QTE', SERIF_R, 11, 0, ['Automatic QTEs', 'QTE automatiques', 'QTEs automatisch', 'QTE automáticos',
                                'QTE automatici', 'QTE自動', '自动QTE']),
     ('S_MONEY', SERIF_R, 11, 0, ['+1,000,000 pesetas', '+1 000 000 pesetas', '+1.000.000 Peseten',
-                                 '+1.000.000 pesetas', '+1.000.000 pesetas', '+1,000,000ペセタ', '+1,000,000比塞塔']),
+                                 '+1.000.000 pesetas', '+1.000.000 pesetas', '+1,000,000ペセタ', '+1,000,000ptas.']),
     # own cheats: all weapons at the merchant (a visit only)
     ('S_SHOPWEP', SERIF_R, 11, 0, ['All weapons at the merchant', 'Toutes les armes chez le marchand',
                                    'Alle Waffen beim Händler', 'Todas las armas en el buhonero',
